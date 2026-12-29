@@ -1,0 +1,2 @@
+"Cohort","n_cells","E6_pos","E7_pos","Both_pos","E7_only","E6_only","Neither","Pct_E6_in_E7pos","Pct_E7_in_E6pos","Raw_Spearman_UMI","Raw_Spearman_logCP10K","Partial_rho_UMI","Partial_p_UMI","Partial_rho_logCP10K","Partial_p_logCP10K","Partial_rho_DoublePos","Partial_p_DoublePos"
+"CE326_preRT_HPV16",5206,909,1692,613,1079,296,3218,36.2,67.4,0.3746,0.3536,0.3418,1.87e-145,0.3347,3.84e-139,0.3622,7.78e-21
